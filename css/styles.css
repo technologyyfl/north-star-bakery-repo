@@ -1,6 +1,7 @@
 * {
     background-color: #2F2A26;
     font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
     margin: 0;
     padding: 0;
     max-width: 100%;
@@ -29,32 +30,35 @@ header {
 h1 {
     padding: 2rem;
     color: #D88C5A;
-    font-family: Helvetica, Arial, san-serif;
+    font-family: Helvetica, Arial, sans-serif;
+}
+
+#mode-settings {
+    width: 15%;
 }
 
 #mode-settings:hover {
     cursor: pointer;
 }
 
-.light-mode,
-.dark-mode {
-    width: 15%;
-}
 
 nav {
     display: flex;
+    flex-wrap: wrap;
     justify-content: space-evenly;
-    font-size: 1.5rem;
+    gap: 0.5rem;
+    font-size: 1.1rem;
     width: 100%;
     background-color: #FFF8F0;
     margin-bottom: 1.5rem;
-    padding: 1rem 0;
+    padding: .75rem 0.5rem;
 }
 
 nav a {
+    width:auto;
     color: #D88C5A;
-    background-color: #FFF8F0;
     text-decoration: none;
+    padding: 0.25rem 0.5rem;
 }
 
 nav a:hover {
@@ -62,16 +66,18 @@ nav a:hover {
 }
 
 audio {
-    display: flex;
-    justify-content: center;
-    align-items: center;
+    display: block;
     width: 100%;
-    opacity: 50%;
-    color-scheme: dark;
+    max-width: 480px;
+    margin: 1.5rem auto;
+    padding: 0.75rem;
+    background-color: #FFFFFF;
+    color-scheme: light;
+    border-radius: 8px;
 }
 
 audio:hover {
-    opacity: 100%;
+    opacity: 1;
 }
 
 .storefront {
@@ -159,6 +165,26 @@ footer {
     background-color: #FFF8F0;
     padding: 4rem;
 }
+
+/* LIGHT MODE */
+
+.light-mode {
+    background-color: #FFF8F0;
+    color: #2F2A26;
+}
+
+
+/* DARK MODE */
+
+.dark-mode {
+    background-color: #2F2A26;
+    color:#FFF8F0;
+}
+
+.dark-mode a {
+    color:#D88C5A;
+}
+
 
 /* --------------------------- PRODUCT PAGE --------------------------- */
 
@@ -482,14 +508,3 @@ button:hover {
 
 }
 
-
-/* DARK MODE */
-
-.dark-mode {
-    background-color: #2F2A26;
-    color:#FFF8F0;
-}
-
-.dark-mode a {
-    color:#D88C5A;
-}
