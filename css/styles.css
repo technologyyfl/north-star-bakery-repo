@@ -168,6 +168,9 @@ footer {
 
 /* LIGHT MODE */
 
+#price-range.light-mode,
+#pastries.light-mode,
+#cakes.light-mode,
 .light-mode {
     background-color: #FFF8F0;
     color: #2F2A26;
@@ -176,12 +179,16 @@ footer {
 
 /* DARK MODE */
 
+#price-range.dark-mode,
+#pastries.dark-mode,
+#cakes.dark-mode,
 .dark-mode {
     background-color: #2F2A26;
     color:#FFF8F0;
 }
 
 .dark-mode a {
+    background-color: #2F2A26;
     color:#D88C5A;
 }
 
@@ -202,14 +209,12 @@ footer {
 
 #pastries p,
 #cakes p {
-    background-color: #FFF8F0;
     text-align: center;
     padding: 2rem;
     margin: 2rem 0;
 }
 
 #price-range {
-    background-color: #FFF8F0;
     text-align: center;
     padding: 2rem;
     margin: 2rem 0;
@@ -222,10 +227,6 @@ footer {
     text-align: center;
     width: 100px;
     line-height: 1.5;
-}
-
-#price-range-label {
-    background-color: #FFF8F0;
 }
 
 /* --------------------------- ABOUT PAGE --------------------------- */
